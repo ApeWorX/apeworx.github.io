@@ -287,6 +287,15 @@ function docsHub() {
       tags: ["network", "blast", "l2"],
     },
     {
+      name: "ape-blockmachine",
+      category: "Ape Plugins",
+      status: "Docs",
+      description: "blockmachine network provider plugin for Ape.",
+      docs: "https://mahdipresario001.github.io/ape-blockmachine/",
+      repo: "https://github.com/MahdiPresario001/ape-blockmachine",
+      tags: ["provider", "blockmachine", "rpc"],
+    },
+    {
       name: "ape-blockscout",
       category: "Ape Plugins",
       status: "README",
