@@ -278,15 +278,6 @@ function docsHub() {
       tags: ["network", "base", "l2"],
     },
     {
-      name: "ape-blast",
-      category: "Ape Plugins",
-      status: "README",
-      description: "Blast ecosystem plugin for Ape.",
-      docs: readme("ape-blast"),
-      repo: repo("ape-blast"),
-      tags: ["network", "blast", "l2"],
-    },
-    {
       name: "ape-blockmachine",
       category: "Ape Plugins",
       status: "Docs",
@@ -357,15 +348,6 @@ function docsHub() {
       docs: readme("ape-etherscan"),
       repo: repo("ape-etherscan"),
       tags: ["explorer", "verification", "etherscan"],
-    },
-    {
-      name: "ape-fantom",
-      category: "Ape Plugins",
-      status: "README",
-      description: "Fantom ecosystem plugin for Ape.",
-      docs: readme("ape-fantom"),
-      repo: repo("ape-fantom"),
-      tags: ["network", "fantom", "ecosystem"],
     },
     {
       name: "ape-flashbots",
@@ -447,15 +429,6 @@ function docsHub() {
       docs: readme("ape-polygon"),
       repo: repo("ape-polygon"),
       tags: ["network", "polygon", "ecosystem"],
-    },
-    {
-      name: "ape-polygon-zkevm",
-      category: "Ape Plugins",
-      status: "README",
-      description: "Polygon zkEVM ecosystem plugin for Ape.",
-      docs: readme("ape-polygon-zkevm"),
-      repo: repo("ape-polygon-zkevm"),
-      tags: ["network", "polygon", "zkevm"],
     },
     {
       name: "ape-safe",

@@ -44,7 +44,6 @@ Source: https://github.com/ApeWorX
 - ape-avalanche: https://github.com/ApeWorX/ape-avalanche#readme
 - ape-aws: https://github.com/ApeWorX/ape-aws#readme
 - ape-base: https://github.com/ApeWorX/ape-base#readme
-- ape-blast: https://github.com/ApeWorX/ape-blast#readme
 - ape-blockmachine: https://mahdipresario001.github.io/ape-blockmachine/
 - ape-blockscout: https://github.com/ApeWorX/ape-blockscout#readme
 - ape-bsc: https://github.com/ApeWorX/ape-bsc#readme
@@ -53,7 +52,6 @@ Source: https://github.com/ApeWorX
 - ape-ens: https://github.com/ApeWorX/ape-ens#readme
 - ape-erpc: https://github.com/ApeWorX/ape-erpc#readme
 - ape-etherscan: https://github.com/ApeWorX/ape-etherscan#readme
-- ape-fantom: https://github.com/ApeWorX/ape-fantom#readme
 - ape-flashbots: https://github.com/ApeWorX/ape-flashbots#readme
 - ape-foundry: https://github.com/ApeWorX/ape-foundry#readme
 - ape-hardhat: https://github.com/ApeWorX/ape-hardhat#readme
@@ -63,7 +61,6 @@ Source: https://github.com/ApeWorX
 - ape-notebook: https://github.com/ApeWorX/ape-notebook#readme
 - ape-optimism: https://github.com/ApeWorX/ape-optimism#readme
 - ape-polygon: https://github.com/ApeWorX/ape-polygon#readme
-- ape-polygon-zkevm: https://github.com/ApeWorX/ape-polygon-zkevm#readme
 - ape-safe: https://docs.apeworx.io/ape-safe/
 - ape-solidity: https://github.com/ApeWorX/ape-solidity#readme
 - ape-sonic: https://github.com/ApeWorX/ape-sonic#readme
