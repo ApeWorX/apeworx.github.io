@@ -45,6 +45,7 @@ Source: https://github.com/ApeWorX
 - ape-aws: https://github.com/ApeWorX/ape-aws#readme
 - ape-base: https://github.com/ApeWorX/ape-base#readme
 - ape-blast: https://github.com/ApeWorX/ape-blast#readme
+- ape-blockmachine: https://mahdipresario001.github.io/ape-blockmachine/
 - ape-blockscout: https://github.com/ApeWorX/ape-blockscout#readme
 - ape-bsc: https://github.com/ApeWorX/ape-bsc#readme
 - ape-chainstack: https://github.com/ApeWorX/ape-chainstack#readme
